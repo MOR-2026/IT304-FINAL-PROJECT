@@ -216,6 +216,10 @@ table.matrix td:first-child{font-weight:700;white-space:nowrap}
 .member h4{font-size:18px;margin-bottom:4px}
 .member .role{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:0;letter-spacing:-.01em}
 
+.disc-list{padding-left:18px;margin:8px 0 0}
+.disc-list li{margin-bottom:8px;font-size:15.5px;color:var(--ink-2)}
+.disc-list li::marker{color:var(--primary)}
+
 /* ---------- references ---------- */
 ul.refs{list-style:none;font-size:15px;padding:0;margin:24px 0 0;color:var(--ink-2)}
 ul.refs li{margin-bottom:14px;word-break:break-word;padding:4px 8px 4px calc(8px + 2.2em);text-indent:-2.2em;border-radius:8px;line-height:1.75}
