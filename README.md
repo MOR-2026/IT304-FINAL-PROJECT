@@ -3,6 +3,8 @@ Final project for IT-304 GMU 2026 Fall semester
 
 **Topic:** Facial recognition and AI surveillance cameras (Flock Safety, police face search, live face scanning).
 
+Site Link: https://mor-2026.github.io/IT304-FINAL-PROJECT/#top
+
 ## Structure
 | Rubric item | Section on the site |
 |---|---|
