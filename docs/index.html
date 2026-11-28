@@ -24,6 +24,7 @@
       <li><a class="link" href="#critical">Critique</a></li>
       <li><a class="link" href="#lenses">Ethics</a></li>
       <li><a class="link" href="#recs">Actions</a></li>
+      <li><a class="link" href="#team">Team</a></li>
       <li><a class="link" href="#refs">Sources</a></li>
     </ul>
     <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -74,15 +75,15 @@
     <h2>What did we choose? Facial recognition and the AI cameras that feed it</h2>
     <div class="narrow">
       <p class="lead">Our team chose <strong>AI-powered surveillance cameras</strong>, with a focus on <strong>facial recognition technology (FRT)</strong>, the software that identifies a person from an image of their face. We use <strong>Flock Safety</strong>, the fast-growing camera network now installed in thousands of U.S. towns, as our central example of how these camera networks spread and get used.</p>
-      <p>Facial recognition is a <em>biometric</em> technology: it uses a body feature as an ID, like a fingerprint. Researchers have worked on it since the 1960s, but it only became accurate enough for mass use after deep learning took over the field in the 2010s.<sup class="cite"><a href="#r1">[1]</a></sup> An early overview in <em>Informing Science</em> described why it is so attractive: it is "one of the few biometric methods that possess the merits of both high accuracy and low intrusiveness."<sup class="cite"><a href="#r3">[3]</a></sup> In other words, it works <strong>from a distance, without you touching anything, and often without you knowing.</strong> That same property is exactly what makes it controversial.</p>
+      <p>Facial recognition is a <em>biometric</em> technology: it uses a body feature as an ID, like a fingerprint. Researchers have worked on it since the 1960s, but it only became accurate enough for mass use after deep learning took over the field in the 2010s <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>)</span>. An early overview in <em>Informing Science</em> described why it is so attractive: it is "one of the few biometric methods that possess the merits of both high accuracy and low intrusiveness" <span class="apa-cite">(<a class="apa" href="#r3">Lin, 2000</a>)</span>. In other words, it works <strong>from a distance, without you touching anything, and often without you knowing.</strong> That same property is exactly what makes it controversial.</p>
     </div>
 
     <div class="callout blue narrow">
-      <strong>An important clarification about Flock.</strong> Flock Safety's standard cameras are <em>automated license plate readers</em> (ALPRs). Flock says they capture vehicles (plate, make, model, color, and details like bike racks or trailers) and that its cameras <strong>"do not use facial recognition."</strong><sup class="cite"><a href="#r4">[4]</a></sup> We still include Flock because it shows how the <em>same AI-camera infrastructure</em> works: thousands of always-on cameras, a shared searchable database, and automatic alerts. Facial recognition adds one more layer on top of that kind of network: identifying the <em>person</em>, not just the car.
+      <strong>An important clarification about Flock.</strong> Flock Safety's standard cameras are <em>automated license plate readers</em> (ALPRs). Flock says they capture vehicles (plate, make, model, color, and details like bike racks or trailers) and that its cameras <strong>"do not use facial recognition."</strong> <span class="apa-cite">(<a class="apa" href="#r4">Flock Safety, 2026</a>)</span> We still include Flock because it shows how the <em>same AI-camera infrastructure</em> works: thousands of always-on cameras, a shared searchable database, and automatic alerts. Facial recognition adds one more layer on top of that kind of network: identifying the <em>person</em>, not just the car.
     </div>
 
     <h3>How does facial recognition actually work?</h3>
-    <p class="narrow">Every system follows roughly the same pipeline. The research literature describes face <em>detection</em> (finding a face in an image), locating key points on the face, extracting features, and then matching those features against stored faces using a similarity score and a threshold.<sup class="cite"><a href="#r1">[1]</a></sup><sup class="cite"><a href="#r3">[3]</a></sup></p>
+    <p class="narrow">Every system follows roughly the same pipeline. The research literature describes face <em>detection</em> (finding a face in an image), locating key points on the face, extracting features, and then matching those features against stored faces using a similarity score and a threshold <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>; <a class="apa" href="#r3">Lin, 2000</a>)</span>.</p>
 
     <div class="pipeline reveal" role="list" aria-label="Facial recognition pipeline">
       <div class="step" role="listitem"><span class="n">1</span><span class="em">📷</span><h4>Capture</h4><p>A camera records video or a photo (CCTV, doorbell, phone, body cam).</p></div>
@@ -114,27 +115,27 @@
     <h3>A short history</h3>
     <div class="grid g2">
       <div class="timeline reveal">
-        <div class="tl-item"><span class="yr">1960s</span><p>Applied research on computer face recognition begins, using the geometry of facial features.<sup class="cite"><a href="#r1">[1]</a></sup></p></div>
-        <div class="tl-item"><span class="yr">1991</span><p>"Eigenfaces" (statistical PCA method) make automated recognition practical in labs.<sup class="cite"><a href="#r1">[1]</a></sup><sup class="cite"><a href="#r3">[3]</a></sup></p></div>
-        <div class="tl-item"><span class="yr">2007</span><p>The "Labeled Faces in the Wild" benchmark tests recognition on messy real-world photos.<sup class="cite"><a href="#r1">[1]</a></sup></p></div>
-        <div class="tl-item"><span class="yr">2010s</span><p>Deep learning (neural networks) "completely transformed" the field. By 2018 a top system reported 99.9%+ accuracy in the MegaFace benchmark competition.<sup class="cite"><a href="#r1">[1]</a></sup></p></div>
+        <div class="tl-item"><span class="yr">1960s</span><p>Applied research on computer face recognition begins, using the geometry of facial features <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>)</span>.</p></div>
+        <div class="tl-item"><span class="yr">1991</span><p>"Eigenfaces" (statistical PCA method) make automated recognition practical in labs <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>; <a class="apa" href="#r3">Lin, 2000</a>)</span>.</p></div>
+        <div class="tl-item"><span class="yr">2007</span><p>The "Labeled Faces in the Wild" benchmark tests recognition on messy real-world photos <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>)</span>.</p></div>
+        <div class="tl-item"><span class="yr">2010s</span><p>Deep learning (neural networks) "completely transformed" the field. By 2018 a top system reported 99.9%+ accuracy in the MegaFace benchmark competition <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>)</span>.</p></div>
       </div>
       <div class="timeline reveal">
-        <div class="tl-item"><span class="yr">2018</span><p>MIT's "Gender Shades" study finds large error gaps by skin type and gender in commercial face-analysis software.<sup class="cite"><a href="#r13">[13]</a></sup></p></div>
-        <div class="tl-item"><span class="yr">2019</span><p>U.S. government lab NIST tests 189 algorithms and finds most show demographic differences.<sup class="cite"><a href="#r14">[14]</a></sup></p></div>
-        <div class="tl-item"><span class="yr">2020</span><p>Robert Williams is wrongfully arrested in Detroit after a bad face match.<sup class="cite"><a href="#r7">[7]</a></sup></p></div>
-        <div class="tl-item"><span class="yr">2024–25</span><p>Clearview AI fined €30.5M in the Netherlands<sup class="cite"><a href="#r12">[12]</a></sup>; reports show Flock data searched for immigration and abortion cases<sup class="cite"><a href="#r5">[5]</a></sup><sup class="cite"><a href="#r6">[6]</a></sup>; New Orleans live face-scanning exposed.<sup class="cite"><a href="#r10">[10]</a></sup></p></div>
+        <div class="tl-item"><span class="yr">2018</span><p>MIT's "Gender Shades" study finds large error gaps by skin type and gender in commercial face-analysis software <span class="apa-cite">(<a class="apa" href="#r19">Buolamwini &amp; Gebru, 2018</a>; <a class="apa" href="#r13">Hardesty, 2018</a>)</span>.</p></div>
+        <div class="tl-item"><span class="yr">2019</span><p>U.S. government lab NIST tests 189 algorithms and finds most show demographic differences <span class="apa-cite">(<a class="apa" href="#r14">National Institute of Standards and Technology [NIST], 2019</a>)</span>.</p></div>
+        <div class="tl-item"><span class="yr">2020</span><p>Robert Williams is wrongfully arrested in Detroit after a bad face match <span class="apa-cite">(<a class="apa" href="#r7">American Civil Liberties Union [ACLU], 2024</a>)</span>.</p></div>
+        <div class="tl-item"><span class="yr">2024–25</span><p>Clearview AI fined €30.5M in the Netherlands <span class="apa-cite">(<a class="apa" href="#r12">Gesley &amp; Spitzley, 2024</a>)</span>; reports show Flock data searched for immigration and abortion cases <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>; <a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span>; New Orleans live face-scanning exposed <span class="apa-cite">(<a class="apa" href="#r10">NPR, 2025</a>)</span>.</p></div>
       </div>
     </div>
 
     <h3>Why did we choose it? Why does it matter?</h3>
     <div class="grid g3">
-      <div class="card reveal"><div class="stat">5,000+</div><div class="stat-label">U.S. communities with Flock AI cameras, as reported in 2025.<sup class="cite"><a href="#r5">[5]</a></sup> These networks are local, but searchable nationwide.</div></div>
-      <div class="card reveal"><div class="stat">30B+</div><div class="stat-label">Photos scraped from the internet into Clearview AI's face database used by law enforcement.<sup class="cite"><a href="#r12">[12]</a></sup> Yours may be in it.</div></div>
-      <div class="card reveal"><div class="stat">0</div><div class="stat-label">Federal U.S. laws that specifically regulate facial recognition, as of the legal analysis we used.<sup class="cite"><a href="#r2">[2]</a></sup> Rules vary town by town and state by state.</div></div>
+      <div class="card reveal"><div class="stat">5,000+</div><div class="stat-label">U.S. communities with Flock AI cameras, as reported in 2025 <span class="apa-cite">(<a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span>. These networks are local, but searchable nationwide.</div></div>
+      <div class="card reveal"><div class="stat">30B+</div><div class="stat-label">Photos scraped from the internet into Clearview AI's face database used by law enforcement <span class="apa-cite">(<a class="apa" href="#r12">Gesley &amp; Spitzley, 2024</a>)</span>. Yours may be in it.</div></div>
+      <div class="card reveal"><div class="stat">0</div><div class="stat-label">Federal U.S. laws that specifically regulate facial recognition, as of the legal analysis we used <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>. Rules vary town by town and state by state.</div></div>
     </div>
     <div class="narrow" style="margin-top:26px">
-      <p>We chose this technology for three reasons. <strong>First, it is already everywhere</strong>, quietly installed at intersections, in shops and on porches, mostly without a public vote. <strong>Second, it touches everyone</strong>: you cannot opt out of having a face, and unlike a password, you cannot reset it after a leak. <strong>Third, it sits right on a fault line</strong> between two things people care about: catching criminals and finding missing people, versus privacy, free movement and equal treatment. As one law review article put it: "facial recognition technology has become increasingly worrisome for many, in part due to the lack of regulations surrounding the technology."<sup class="cite"><a href="#r2">[2]</a></sup></p>
+      <p>We chose this technology for three reasons. <strong>First, it is already everywhere</strong>, quietly installed at intersections, in shops and on porches, mostly without a public vote. <strong>Second, it touches everyone</strong>: you cannot opt out of having a face, and unlike a password, you cannot reset it after a leak. <strong>Third, it sits right on a fault line</strong> between two things people care about: catching criminals and finding missing people, versus privacy, free movement and equal treatment. As one law review article put it: "facial recognition technology has become increasingly worrisome for many, in part due to the lack of regulations surrounding the technology" <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</p>
     </div>
   </div>
 </section>
@@ -154,16 +155,16 @@
         <p>Sold to cities, police, HOAs and businesses as a crime-solving tool.</p>
       </div>
       <div class="case-body">
-        <p><strong>What it is.</strong> Flock sells solar-powered cameras mounted on poles that photograph every passing vehicle and use AI to log its plate and features. Flock describes this as a "Vehicle Fingerprint" (make, model, color, roof racks, trailers) and says its cameras capture "vehicles, not faces." Customers choose how long to keep the data, and Flock recommends a seven-day default.<sup class="cite"><a href="#r4">[4]</a></sup> By 2025 the cameras were in <strong>more than 5,000 communities</strong>.<sup class="cite"><a href="#r5">[5]</a></sup></p>
+        <p><strong>What it is.</strong> Flock sells solar-powered cameras mounted on poles that photograph every passing vehicle and use AI to log its plate and features. Flock describes this as a "Vehicle Fingerprint" (make, model, color, roof racks, trailers) and says its cameras capture "vehicles, not faces." Customers choose how long to keep the data, and Flock recommends a seven-day default <span class="apa-cite">(<a class="apa" href="#r4">Flock Safety, 2026</a>)</span>. By 2025 the cameras were in <strong>more than 5,000 communities</strong> <span class="apa-cite">(<a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span>.</p>
         <p><strong>How it is used.</strong> An officer types in a plate or description and the system searches not just their own cameras but, if allowed, the cameras of other agencies across the country. That sharing feature is what turns local cameras into a national tracking tool.</p>
         <div class="facts">
-          <div class="fact"><b>83,000+</b><span>cameras searched by one Texas officer looking for one woman<sup class="cite"><a href="#r6">[6]</a></sup></span></div>
-          <div class="fact"><b>6,809</b><span>separate Flock camera networks included in that single search<sup class="cite"><a href="#r6">[6]</a></sup></span></div>
-          <div class="fact"><b>4,000+</b><span>lookups by local police done for federal agencies or with an immigration focus, per records from one Illinois city<sup class="cite"><a href="#r5">[5]</a></sup></span></div>
+          <div class="fact"><b>83,000+</b><span>cameras searched by one Texas officer looking for one woman <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>)</span></span></div>
+          <div class="fact"><b>6,809</b><span>separate Flock camera networks included in that single search <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>)</span></span></div>
+          <div class="fact"><b>4,000+</b><span>lookups by local police done for federal agencies or with an immigration focus, per records from one Illinois city <span class="apa-cite">(<a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span></span></div>
         </div>
         <h4>Two stories that made national news</h4>
-        <p>🟥 <strong>An abortion search across state lines (2025).</strong> A Texas sheriff's office searched Flock data from more than 83,000 cameras, including networks in states such as Washington and Illinois, for a woman suspected of self-managing an abortion. The logged reason was <em>"had an abortion, search for female."</em><sup class="cite"><a href="#r6">[6]</a></sup> The sheriff's office and Flock later described it as a welfare/missing-person search;<sup class="cite"><a href="#r16">[16]</a></sup> 404 Media later reported court records showing police had considered charging her with a crime.<sup class="cite"><a href="#r17">[17]</a></sup></p>
-        <p>🟥 <strong>Immigration enforcement through the "side door" (2025).</strong> Records from Danville, Illinois showed more than 4,000 nationwide or statewide lookups by local and state police done at the federal government's request, as an "informal" favor, or with an immigration focus. Flock had no formal contract with ICE; access came by asking local police to search.<sup class="cite"><a href="#r5">[5]</a></sup></p>
+        <p>🟥 <strong>An abortion search across state lines (2025).</strong> A Texas sheriff's office searched Flock data from more than 83,000 cameras, including networks in states such as Washington and Illinois, for a woman suspected of self-managing an abortion. The logged reason was <em>"had an abortion, search for female"</em> <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>)</span>. The sheriff's office and Flock later described it as a welfare/missing-person search <span class="apa-cite">(<a class="apa" href="#r16">Electronic Frontier Foundation, 2025</a>)</span>; 404 Media later reported court records showing police had considered charging her with a crime <span class="apa-cite">(<a class="apa" href="#r17">404 Media, 2025b</a>)</span>.</p>
+        <p>🟥 <strong>Immigration enforcement through the "side door" (2025).</strong> Records from Danville, Illinois showed more than 4,000 nationwide or statewide lookups by local and state police done at the federal government's request, as an "informal" favor, or with an immigration focus. Flock had no formal contract with ICE; access came by asking local police to search <span class="apa-cite">(<a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span>.</p>
         <div><span class="pill blue">Real-world use: ✔ documented</span><span class="pill">Tech: ALPR + AI object recognition</span><span class="pill red">Key issue: data sharing &amp; mission creep</span></div>
       </div>
     </article>
@@ -176,7 +177,7 @@
         <p>Police run a still from security video through facial recognition to generate suspects.</p>
       </div>
       <div class="case-body">
-        <p><strong>What happened.</strong> In 2020 Detroit police arrested <strong>Robert Williams</strong> at his home in Farmington Hills, in front of his wife and two young daughters, for allegedly stealing watches from a Detroit store. The lead came from a facial recognition search, and it was wrong.<sup class="cite"><a href="#r7">[7]</a></sup> In 2023, <strong>Porcha Woodruff</strong>, eight months pregnant, was arrested at home in front of her children for robbery and carjacking based on a facial recognition match. She was held until about 7 p.m., and prosecutors dropped the case for "insufficient evidence."<sup class="cite"><a href="#r8">[8]</a></sup></p>
+        <p><strong>What happened.</strong> In 2020 Detroit police arrested <strong>Robert Williams</strong> at his home in Farmington Hills, in front of his wife and two young daughters, for allegedly stealing watches from a Detroit store. The lead came from a facial recognition search, and it was wrong <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span>. In 2023, <strong>Porcha Woodruff</strong>, eight months pregnant, was arrested at home in front of her children for robbery and carjacking based on a facial recognition match. She was held until about 7 p.m., and prosecutors dropped the case for "insufficient evidence" <span class="apa-cite">(<a class="apa" href="#r8">NBC News, 2023</a>)</span>.</p>
       </div>
       <div class="case-story">
         <div class="story" aria-label="Comic-style story of a wrongful arrest">
@@ -189,11 +190,11 @@
       </div>
       <div class="case-body">
         <div class="facts">
-          <div class="fact"><b>3</b><span>known wrongful arrests where Detroit police relied on FRT, and all three people were Black<sup class="cite"><a href="#r7">[7]</a></sup></span></div>
-          <div class="fact"><b>2017</b><span>Detroit must audit every case since this year where FRT helped get an arrest warrant<sup class="cite"><a href="#r7">[7]</a></sup></span></div>
-          <div class="fact"><b>4 yrs</b><span>the court keeps oversight of the 2024 settlement<sup class="cite"><a href="#r7">[7]</a></sup></span></div>
+          <div class="fact"><b>3</b><span>known wrongful arrests where Detroit police relied on FRT, and all three people were Black <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span></span></div>
+          <div class="fact"><b>2017</b><span>Detroit must audit every case since this year where FRT helped get an arrest warrant <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span></span></div>
+          <div class="fact"><b>4 yrs</b><span>the court keeps oversight of the 2024 settlement <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span></span></div>
         </div>
-        <p><strong>What changed.</strong> Under the June 2024 settlement of <em>Williams v. City of Detroit</em>, police may no longer arrest anyone based <em>only</em> on a facial recognition result, or on a photo lineup that comes straight from a face search. Officers must be trained that the technology misidentifies people of color at higher rates.<sup class="cite"><a href="#r7">[7]</a></sup><sup class="cite"><a href="#r11">[11]</a></sup> Not every case ended the same way: a federal court later ruled against Woodruff in her lawsuit.<sup class="cite"><a href="#r9">[9]</a></sup></p>
+        <p><strong>What changed.</strong> Under the June 2024 settlement of <em>Williams v. City of Detroit</em>, police may no longer arrest anyone based <em>only</em> on a facial recognition result, or on a photo lineup that comes straight from a face search. Officers must be trained that the technology misidentifies people of color at higher rates <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>; <a class="apa" href="#r11">Michigan Public, 2024</a>)</span>. Not every case ended the same way: a federal court later ruled against Woodruff in her lawsuit <span class="apa-cite">(<a class="apa" href="#r9">Michigan Public, 2025</a>)</span>.</p>
         <div><span class="pill blue">Real-world use: ✔ documented</span><span class="pill">Tech: 1-to-many face identification</span><span class="pill red">Key issue: accuracy, bias &amp; automation bias</span></div>
       </div>
     </article>
@@ -206,8 +207,8 @@
         <p>A nonprofit camera network that scans faces live and pings police phones.</p>
       </div>
       <div class="case-body">
-        <p><strong>What it is.</strong> Project NOLA is a private nonprofit founded in 2009 by a former police officer. It pulls feeds from <strong>over 5,000 cameras</strong> on private property. Since 2022, about <strong>200</strong> of the most advanced ones run <strong>live facial recognition</strong> against "hot lists" of about <strong>250 people</strong>, with a computer voice announcing hits, "hundreds" on busy days.<sup class="cite"><a href="#r10">[10]</a></sup></p>
-        <p><strong>The controversy.</strong> New Orleans had a city ordinance limiting police use of facial recognition. After questions arose, the police superintendent paused the real-time alerts in spring 2025, and the practice became public through a <em>Washington Post</em> investigation in May 2025. A council proposal to address it afterward did not advance.<sup class="cite"><a href="#r10">[10]</a></sup></p>
+        <p><strong>What it is.</strong> Project NOLA is a private nonprofit founded in 2009 by a former police officer. It pulls feeds from <strong>over 5,000 cameras</strong> on private property. Since 2022, about <strong>200</strong> of the most advanced ones run <strong>live facial recognition</strong> against "hot lists" of about <strong>250 people</strong>, with a computer voice announcing hits, "hundreds" on busy days <span class="apa-cite">(<a class="apa" href="#r10">NPR, 2025</a>)</span>.</p>
+        <p><strong>The controversy.</strong> New Orleans had a city ordinance limiting police use of facial recognition. After questions arose, the police superintendent paused the real-time alerts in spring 2025, and the practice became public through a <em>Washington Post</em> investigation in May 2025. A council proposal to address it afterward did not advance <span class="apa-cite">(<a class="apa" href="#r10">NPR, 2025</a>)</span>.</p>
         <div class="callout red"><strong>Why this case matters:</strong> it shows how <em>live</em> facial recognition can arrive through a private partner, outside the normal public approval process, even in a city that had rules on the books.</div>
         <div><span class="pill blue">Real-world use: ✔ documented</span><span class="pill">Tech: real-time 1-to-many identification</span><span class="pill red">Key issue: accountability &amp; public consent</span></div>
       </div>
@@ -218,12 +219,12 @@
       <div class="card reveal">
         <div class="icon">🌐</div>
         <h4>Clearview AI</h4>
-        <p>Clearview built a database of <strong>more than 30 billion photos</strong> collected from public websites and sells face search to law enforcement. In 2024, the Dutch data protection authority fined it <strong>€30.5 million</strong> for violating Europe's privacy law (GDPR).<sup class="cite"><a href="#r12">[12]</a></sup></p>
+        <p>Clearview built a database of <strong>more than 30 billion photos</strong> collected from public websites and sells face search to law enforcement. In 2024, the Dutch data protection authority fined it <strong>€30.5 million</strong> for violating Europe's privacy law (GDPR) <span class="apa-cite">(<a class="apa" href="#r12">Gesley &amp; Spitzley, 2024</a>)</span>.</p>
       </div>
       <div class="card reveal">
         <div class="icon">🛂</div>
         <h4>Airports and phones</h4>
-        <p>Not all uses are policing. U.S. Customs and Border Protection uses face matching at airports, and consumer uses include Apple Face ID. In 2018, CBP at Washington Dulles caught a traveler using someone else's passport.<sup class="cite"><a href="#r2">[2]</a></sup> These <em>1:1, consent-based</em> uses raise far fewer concerns.</p>
+        <p>Not all uses are policing. U.S. Customs and Border Protection uses face matching at airports, and consumer uses include Apple Face ID. In 2018, CBP at Washington Dulles caught a traveler using someone else's passport <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>. These <em>1:1, consent-based</em> uses raise far fewer concerns.</p>
       </div>
     </div>
   </div>
@@ -244,21 +245,21 @@
       <div class="bar-row"><span class="bar-label">Darker-skinned women, system A</span><div class="bar-track"><div class="bar" data-w="20.8" style="background:var(--amber)"></div></div><span class="bar-val">20.8%</span></div>
       <div class="bar-row"><span class="bar-label">Darker-skinned women, system B</span><div class="bar-track"><div class="bar" data-w="34.5" style="background:var(--accent)"></div></div><span class="bar-val">34.5%</span></div>
       <div class="bar-row"><span class="bar-label">Darker-skinned women, system C</span><div class="bar-track"><div class="bar" data-w="34.7" style="background:var(--accent)"></div></div><span class="bar-val">34.7%</span></div>
-      <div class="src">Source: Buolamwini &amp; Gebru (2018), via MIT News.<sup class="cite"><a href="#r13">[13]</a></sup> Note: this study measured <em>gender classification</em>, not identity matching, but it exposed how training data skews results.</div>
+      <div class="src">Source: <a class="apa" href="#r19">Buolamwini &amp; Gebru (2018)</a>, as reported by <a class="apa" href="#r13">Hardesty (2018)</a>. Note: this study measured <em>gender classification</em>, not identity matching, but it exposed how training data skews results.</div>
     </div>
     <div class="grid g2">
       <div class="card reveal">
         <div class="stat">10–100×</div>
-        <div class="stat-label">In NIST's test of <strong>189 algorithms from 99 developers</strong>, false positives for Asian and African American faces were often 10 to 100 times higher than for white faces in one-to-one matching. One-to-many searches showed higher false positives for African American women.<sup class="cite"><a href="#r14">[14]</a></sup></div>
+        <div class="stat-label">In NIST's test of <strong>189 algorithms from 99 developers</strong>, false positives for Asian and African American faces were often 10 to 100 times higher than for white faces in one-to-one matching. One-to-many searches showed higher false positives for African American women <span class="apa-cite">(<a class="apa" href="#r14">NIST, 2019</a>)</span>.</div>
       </div>
       <div class="card reveal">
         <div class="stat">40% vs 5%</div>
-        <div class="stat-label">Error rates for non-white vs. white individuals in one 2018 report on Amazon Rekognition, as cited in our law review source.<sup class="cite"><a href="#r2">[2]</a></sup></div>
+        <div class="stat-label">Error rates for non-white vs. white individuals in one 2018 report on Amazon Rekognition, as cited in our law review source <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</div>
       </div>
     </div>
 
     <h3>Challenge 2: The real world is messy</h3>
-    <p class="narrow">Lab photos are well lit and face the camera. Street cameras are not. Researchers have long listed the same enemies of accuracy: camera noise, cluttered backgrounds, lighting, head pose, partial blocking (hats, masks), facial expression, and even makeup or hairstyle.<sup class="cite"><a href="#r3">[3]</a></sup> The IEEE review calls pose, illumination and expression the "PIE problem," and notes that systems work best only under controlled lighting.<sup class="cite"><a href="#r1">[1]</a></sup></p>
+    <p class="narrow">Lab photos are well lit and face the camera. Street cameras are not. Researchers have long listed the same enemies of accuracy: camera noise, cluttered backgrounds, lighting, head pose, partial blocking (hats, masks), facial expression, and even makeup or hairstyle <span class="apa-cite">(<a class="apa" href="#r3">Lin, 2000</a>)</span>. The IEEE review calls pose, illumination and expression the "PIE problem," and notes that systems work best only under controlled lighting <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>)</span>.</p>
     <div class="grid g4">
       <div class="card reveal"><div class="icon">🌗</div><h4>Lighting</h4><p class="muted">Night, glare and shadows change how a face looks.</p></div>
       <div class="card reveal"><div class="icon">↪️</div><h4>Angle</h4><p class="muted">Ceiling cameras see the top of heads, not faces.</p></div>
@@ -287,10 +288,10 @@
     </div>
 
     <h3>Challenge 4: People trust the computer too much</h3>
-    <p class="narrow">Vendors and police policies usually say a match is only an "investigative lead." But in Detroit, matches flowed straight into photo lineups and arrests. This is called <strong>automation bias</strong>: when a machine says "match," humans stop looking for evidence that it is wrong. That is why Detroit's settlement bans lineups based solely on a face-search lead.<sup class="cite"><a href="#r7">[7]</a></sup></p>
+    <p class="narrow">Vendors and police policies usually say a match is only an "investigative lead." But in Detroit, matches flowed straight into photo lineups and arrests. This is called <strong>automation bias</strong>: when a machine says "match," humans stop looking for evidence that it is wrong. That is why Detroit's settlement bans lineups based solely on a face-search lead <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span>.</p>
 
     <h3>Challenge 5: Data travels farther than anyone intended</h3>
-    <p class="narrow">A town might approve Flock cameras to catch car thieves. But once the data sits in a shared, searchable network, it can be used for purposes that town never voted on, like an out-of-state abortion investigation or immigration enforcement.<sup class="cite"><a href="#r5">[5]</a></sup><sup class="cite"><a href="#r6">[6]</a></sup> And because the U.S. has no federal facial recognition law, protection depends on where you live: Illinois, Texas, Washington and California each have different rules.<sup class="cite"><a href="#r2">[2]</a></sup></p>
+    <p class="narrow">A town might approve Flock cameras to catch car thieves. But once the data sits in a shared, searchable network, it can be used for purposes that town never voted on, like an out-of-state abortion investigation or immigration enforcement <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>; <a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span>. And because the U.S. has no federal facial recognition law, protection depends on where you live: Illinois, Texas, Washington and California each have different rules <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</p>
   </div>
 </section>
 
@@ -299,9 +300,9 @@
   <div class="wrap">
     <div class="eyebrow">Part 3a · Critical discussion</div>
     <h2>Social implications: what is really at stake?</h2>
-    <p class="lead narrow">It is tempting to treat this as a technical problem: fix the bias, improve the cameras. But even a <em>perfect</em> system would raise hard questions. As our law review source notes, even accurate facial recognition creates privacy and safety concerns.<sup class="cite"><a href="#r2">[2]</a></sup></p>
+    <p class="lead narrow">It is tempting to treat this as a technical problem: fix the bias, improve the cameras. But even a <em>perfect</em> system would raise hard questions. As our law review source notes, even accurate facial recognition creates privacy and safety concerns <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</p>
 
-    <blockquote>"Facial recognition technology has certainly developed over time but is still far from perfect."<cite>McClellan, <em>Journal of Business &amp; Technology Law</em> (2020)<sup class="cite"><a href="#r2">[2]</a></sup></cite></blockquote>
+    <blockquote>"Facial recognition technology has certainly developed over time but is still far from perfect."<cite>McClellan, <em>Journal of Business &amp; Technology Law</em> (2020) <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span></cite></blockquote>
 
     <div class="grid g2">
       <div class="card reveal">
@@ -310,28 +311,28 @@
       </div>
       <div class="card reveal">
         <h4>⚖️ Unequal harm</h4>
-        <p class="muted">Errors are not spread evenly. Higher false-match rates for Black and Asian faces<sup class="cite"><a href="#r14">[14]</a></sup>, plus heavier policing in some neighborhoods, means the same people carry most of the risk. All three of Detroit's known wrongful FRT arrests were of Black residents.<sup class="cite"><a href="#r7">[7]</a></sup></p>
+        <p class="muted">Errors are not spread evenly. Higher false-match rates for Black and Asian faces <span class="apa-cite">(<a class="apa" href="#r14">NIST, 2019</a>)</span>, plus heavier policing in some neighborhoods, means the same people carry most of the risk. All three of Detroit's known wrongful FRT arrests were of Black residents <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span>.</p>
       </div>
       <div class="card reveal">
         <h4>📢 Chilling effects on free speech</h4>
-        <p class="muted">If attending a protest means being identified, many people will simply stay home. Our law review source discusses Hong Kong's 2019 protests, where demonstrators tried to block facial recognition cameras.<sup class="cite"><a href="#r2">[2]</a></sup> In the U.S., 404 Media reported California police using an AI camera system to investigate an immigration protest.<sup class="cite"><a href="#r18">[18]</a></sup></p>
+        <p class="muted">If attending a protest means being identified, many people will simply stay home. Our law review source discusses Hong Kong's 2019 protests, where demonstrators tried to block facial recognition cameras <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>. In the U.S., 404 Media reported California police using an AI camera system to investigate an immigration protest <span class="apa-cite">(<a class="apa" href="#r18">404 Media, 2025a</a>)</span>.</p>
       </div>
       <div class="card reveal">
         <h4>🔁 Mission creep</h4>
-        <p class="muted">Tools bought for one purpose get used for others. Flock lookups for immigration and abortion investigations<sup class="cite"><a href="#r5">[5]</a></sup><sup class="cite"><a href="#r6">[6]</a></sup> show how "catch car thieves" can become "track anyone, for anything" without a new public decision.</p>
+        <p class="muted">Tools bought for one purpose get used for others. Flock lookups for immigration and abortion investigations <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>; <a class="apa" href="#r5">Koebler &amp; Cox, 2025</a>)</span> show how "catch car thieves" can become "track anyone, for anything" without a new public decision.</p>
       </div>
       <div class="card reveal">
         <h4>🔓 Breaches can't be undone</h4>
-        <p class="muted">A stolen password can be changed. A stolen faceprint cannot. Ironically, early research sold face recognition as a way to make it "virtually impossible" for hackers to steal your password.<sup class="cite"><a href="#r3">[3]</a></sup> The flip side is that your face becomes a permanent key.</p>
+        <p class="muted">A stolen password can be changed. A stolen faceprint cannot. Ironically, early research sold face recognition as a way to make it "virtually impossible" for hackers to steal your password <span class="apa-cite">(<a class="apa" href="#r3">Lin, 2000</a>)</span>. The flip side is that your face becomes a permanent key.</p>
       </div>
       <div class="card reveal">
         <h4>🏢 Private power, public consequences</h4>
-        <p class="muted">Companies like Flock, Clearview and nonprofits like Project NOLA make key decisions about data sharing and retention, often outside public oversight.<sup class="cite"><a href="#r10">[10]</a></sup><sup class="cite"><a href="#r12">[12]</a></sup> Communities often learn how the system is used only through journalists and records requests.</p>
+        <p class="muted">Companies like Flock, Clearview and nonprofits like Project NOLA make key decisions about data sharing and retention, often outside public oversight <span class="apa-cite">(<a class="apa" href="#r12">Gesley &amp; Spitzley, 2024</a>; <a class="apa" href="#r10">NPR, 2025</a>)</span>. Communities often learn how the system is used only through journalists and records requests.</p>
       </div>
     </div>
 
     <h3>But there are real benefits too</h3>
-    <p class="narrow">A fair critique has to take the benefits seriously. Our sources describe facial recognition helping catch an impostor at an airport, NYPD solving a case in under 24 hours, detecting distracted drivers, and even helping identify rare genetic conditions.<sup class="cite"><a href="#r2">[2]</a></sup> The IEEE review sees the technology as having "many potential application prospects" while warning that it "will easily cause technical, legal, and ethical problems."<sup class="cite"><a href="#r1">[1]</a></sup> The question is not "good or evil," but <strong>who uses it, for what, with what limits, and who pays when it is wrong.</strong> That is exactly where ethical lenses help.</p>
+    <p class="narrow">A fair critique has to take the benefits seriously. Our sources describe facial recognition helping catch an impostor at an airport, NYPD solving a case in under 24 hours, detecting distracted drivers, and even helping identify rare genetic conditions <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>. The IEEE review sees the technology as having "many potential application prospects" while warning that it "will easily cause technical, legal, and ethical problems" <span class="apa-cite">(<a class="apa" href="#r1">Li et al., 2020</a>)</span>. The question is not "good or evil," but <strong>who uses it, for what, with what limits, and who pays when it is wrong.</strong> That is exactly where ethical lenses help.</p>
 
     <div class="chart reveal">
       <h4>Risk map: not all uses are equal</h4>
@@ -387,7 +388,7 @@
       <h3>📜 Deontology / Rights: "Does it respect people as ends, not just means?"</h3>
       <span class="verdict v-no">Verdict: Mass, warrantless scanning is wrong, even if it "works"</span>
       <p>Deontology (associated with Immanuel Kant) says some actions are right or wrong in themselves, regardless of outcomes. People have duties to one another and rights that should not be traded away for convenience. Key duties here: respect for privacy, consent, and the presumption of innocence.</p>
-      <p><strong>How this lens changes the picture:</strong> Scanning everyone who walks by treats every person as a <em>suspect to be checked</em>, which violates the presumption of innocence. Taking billions of faces from the internet without consent (Clearview) uses people merely as data. Even a perfectly accurate system fails this test. However, a deontologist could accept <strong>targeted</strong> uses with consent or a warrant, like a passport check you knowingly submit to, or a judge-approved search for a specific suspect. This matches the warrant-based approach our law review source proposes.<sup class="cite"><a href="#r2">[2]</a></sup></p>
+      <p><strong>How this lens changes the picture:</strong> Scanning everyone who walks by treats every person as a <em>suspect to be checked</em>, which violates the presumption of innocence. Taking billions of faces from the internet without consent (Clearview) uses people merely as data. Even a perfectly accurate system fails this test. However, a deontologist could accept <strong>targeted</strong> uses with consent or a warrant, like a passport check you knowingly submit to, or a judge-approved search for a specific suspect. This matches the warrant-based approach our law review source proposes <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</p>
       <p class="muted"><strong>Weakness of this lens:</strong> Strict rules may block uses that would save lives, like finding an abducted child quickly.</p>
     </div>
     <div class="lens-panel" role="tabpanel" id="lens-virtue" aria-labelledby="tab-virtue" hidden>
@@ -401,7 +402,7 @@
       <h3>🤝 Justice as fairness: "Would you accept this if you didn't know who you'd be?"</h3>
       <span class="verdict v-no">Verdict: Unjust as currently deployed, because the burdens fall on those already disadvantaged</span>
       <p>Philosopher John Rawls asked us to imagine choosing society's rules behind a "veil of ignorance," not knowing if you'd be rich or poor, Black or white, a police chief or a protester. Fair rules are ones you'd accept from any position.</p>
-      <p><strong>How this lens changes the picture:</strong> Behind the veil, you'd know you might be a darker-skinned woman facing error rates many times higher than others<sup class="cite"><a href="#r13">[13]</a></sup><sup class="cite"><a href="#r14">[14]</a></sup>, or someone traveling for medical care whose plate is searched across state lines.<sup class="cite"><a href="#r6">[6]</a></sup> You would not accept a system where benefits (convenience, safety) go to many while severe harms concentrate on a few groups. This lens demands <strong>equal accuracy, equal protection, and a voice for affected communities</strong>.</p>
+      <p><strong>How this lens changes the picture:</strong> Behind the veil, you'd know you might be a darker-skinned woman facing error rates many times higher than others <span class="apa-cite">(<a class="apa" href="#r19">Buolamwini &amp; Gebru, 2018</a>; <a class="apa" href="#r13">Hardesty, 2018</a>; <a class="apa" href="#r14">NIST, 2019</a>)</span>, or someone traveling for medical care whose plate is searched across state lines <span class="apa-cite">(<a class="apa" href="#r6">Alajaji, 2025</a>)</span>. You would not accept a system where benefits (convenience, safety) go to many while severe harms concentrate on a few groups. This lens demands <strong>equal accuracy, equal protection, and a voice for affected communities</strong>.</p>
       <p class="muted"><strong>Weakness of this lens:</strong> It focuses on distribution, so it can say less about uses that are equally invasive for everyone.</p>
     </div>
 
@@ -436,8 +437,8 @@
         <div class="who">Technical</div>
         <h4>Build it to fail safely</h4>
         <ul>
-          <li><strong>Independent bias testing</strong> before purchase, using NIST-style evaluations across race, sex and age, and publish the results.<sup class="cite"><a href="#r14">[14]</a></sup></li>
-          <li><strong>Short default retention</strong> with automatic deletion (Flock's recommended 7-day default<sup class="cite"><a href="#r4">[4]</a></sup> should be a maximum, not a suggestion).</li>
+          <li><strong>Independent bias testing</strong> before purchase, using NIST-style evaluations across race, sex and age, and publish the results <span class="apa-cite">(<a class="apa" href="#r14">NIST, 2019</a>)</span>.</li>
+          <li><strong>Short default retention</strong> with automatic deletion (Flock's recommended 7-day default <span class="apa-cite">(<a class="apa" href="#r4">Flock Safety, 2026</a>)</span> should be a maximum, not a suggestion).</li>
           <li><strong>Required case numbers and specific reasons</strong> for every search, with automatic audit logs that flag vague reasons like "investigation."</li>
           <li><strong>Geofenced sharing</strong>: block out-of-state searches by default, especially for sensitive categories like immigration or reproductive health.</li>
           <li>Show match results with <strong>confidence scores and warnings</strong>, never as a single "hit."</li>
@@ -447,8 +448,8 @@
         <div class="who">Social / organizational</div>
         <h4>Keep humans honest</h4>
         <ul>
-          <li><strong>Never arrest on a match alone.</strong> Adopt Detroit's settlement rules everywhere: independent evidence is required, and no lineups built only from a face search.<sup class="cite"><a href="#r7">[7]</a></sup></li>
-          <li><strong>Training on automation bias</strong> and on documented error rates for people of color.<sup class="cite"><a href="#r7">[7]</a></sup></li>
+          <li><strong>Never arrest on a match alone.</strong> Adopt Detroit's settlement rules everywhere: independent evidence is required, and no lineups built only from a face search <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span>.</li>
+          <li><strong>Training on automation bias</strong> and on documented error rates for people of color <span class="apa-cite">(<a class="apa" href="#r7">ACLU, 2024</a>)</span>.</li>
           <li><strong>Community approval before deployment</strong>: public hearings, published policies, and a vote, not a quiet vendor contract.</li>
           <li><strong>Public transparency dashboards</strong> showing number of searches, reasons, and outcomes.</li>
           <li><strong>Notify people</strong> when face recognition was used in their case, so they can challenge it.</li>
@@ -458,10 +459,10 @@
         <div class="who">Policy / law</div>
         <h4>Set clear limits</h4>
         <ul>
-          <li><strong>A federal law</strong> built on "accountability, transparency, and privacy," as our law review source recommends.<sup class="cite"><a href="#r2">[2]</a></sup></li>
-          <li><strong>Warrants</strong> for face searches, modeled on wiretap rules, plus a private right to sue for misuse, as in Illinois' biometric privacy law.<sup class="cite"><a href="#r2">[2]</a></sup></li>
-          <li><strong>Ban or tightly limit live public face scanning</strong>, following the EU AI Act, which prohibits it for police except for narrow cases like abducted victims or imminent threats.<sup class="cite"><a href="#r15">[15]</a></sup></li>
-          <li><strong>Ban untargeted scraping</strong> of faces from the internet to build databases, as the EU AI Act does.<sup class="cite"><a href="#r15">[15]</a></sup></li>
+          <li><strong>A federal law</strong> built on "accountability, transparency, and privacy," as our law review source recommends <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</li>
+          <li><strong>Warrants</strong> for face searches, modeled on wiretap rules, plus a private right to sue for misuse, as in Illinois' biometric privacy law <span class="apa-cite">(<a class="apa" href="#r2">McClellan, 2020</a>)</span>.</li>
+          <li><strong>Ban or tightly limit live public face scanning</strong>, following the EU AI Act, which prohibits it for police except for narrow cases like abducted victims or imminent threats <span class="apa-cite">(<a class="apa" href="#r15">European Commission, n.d.</a>)</span>.</li>
+          <li><strong>Ban untargeted scraping</strong> of faces from the internet to build databases, as the EU AI Act does <span class="apa-cite">(<a class="apa" href="#r15">European Commission, n.d.</a>)</span>.</li>
           <li><strong>Limit data sharing</strong> across state lines and with federal agencies without a court order.</li>
         </ul>
       </div>
@@ -488,32 +489,50 @@
   </div>
 </section>
 
+<!-- ============ TEAM ============ -->
+<section id="team" class="tint">
+  <div class="wrap">
+    <div class="eyebrow">The team</div>
+    <h2>Who made this</h2>
+    <p class="lead narrow">This site was researched, written and designed by our IT 304 project group.</p>
+    <!-- TEAM MEMBERS: replace each "Member name" and "Role / contribution" below with your own details. -->
+    <div class="grid g4 team-grid">
+      <div class="card member reveal"><div class="avatar" aria-hidden="true">1</div><h4>Member name</h4><p class="role">Role / contribution</p></div>
+      <div class="card member reveal"><div class="avatar" aria-hidden="true">2</div><h4>Member name</h4><p class="role">Role / contribution</p></div>
+      <div class="card member reveal"><div class="avatar" aria-hidden="true">3</div><h4>Member name</h4><p class="role">Role / contribution</p></div>
+      <div class="card member reveal"><div class="avatar" aria-hidden="true">4</div><h4>Member name</h4><p class="role">Role / contribution</p></div>
+    </div>
+    <p class="muted" style="font-size:14px;margin-top:18px">IT 304 · George Mason University · Fall 2026</p>
+  </div>
+</section>
+
 <!-- ============ REFERENCES ============ -->
 <section id="refs">
   <div class="wrap">
     <div class="eyebrow">Sources</div>
     <h2>References</h2>
-    <p class="muted narrow">Sources marked <span class="badge">Core</span> are the three course-required readings. All others are news reports, court/organization records, or official documents verifying that the use cases are real.</p>
-    <ol class="refs">
-      <li id="r1"><span class="badge">Core</span>Li, L., Mu, X., Li, S., &amp; Peng, H. (2020). A review of face recognition technology. <em>IEEE Access, 8</em>, 139110. <a href="https://doi.org/10.1109/ACCESS.2020.3011028">https://doi.org/10.1109/ACCESS.2020.3011028</a> (<a href="https://ieeexplore.ieee.org/abstract/document/9145558">IEEE Xplore</a>)</li>
-      <li id="r2"><span class="badge">Core</span>McClellan, E. (2020). Facial recognition technology: Balancing the benefits and concerns. <em>Journal of Business &amp; Technology Law, 15</em>(2), 363. <a href="https://digitalcommons.law.umaryland.edu/jbtl/vol15/iss2/7/">https://digitalcommons.law.umaryland.edu/jbtl/vol15/iss2/7/</a> (<a href="https://access.heinonline.com/HOL/Page?collection=journals&amp;handle=hein.journals/jobtela15&amp;id=366&amp;men_tab=srchresults">HeinOnline</a>)</li>
-      <li id="r3"><span class="badge">Core</span>Lin, S.-H. (2000). An introduction to face recognition technology. <em>Informing Science, 3</em>(1), 1–7. <a href="https://inform.nu/Articles/Vol3/v3n1p01-07.pdf">https://inform.nu/Articles/Vol3/v3n1p01-07.pdf</a></li>
-      <li id="r4">Flock Safety. (2026). What do Flock cameras actually capture? Vehicles, not faces. <em>Flock Safety Blog</em>. <a href="https://www.flocksafety.com/blog/what-do-flock-cameras-actually-capture">https://www.flocksafety.com/blog/what-do-flock-cameras-actually-capture</a></li>
+    <p class="muted narrow">References follow APA 7th edition style and are listed alphabetically. Entries tagged <span class="badge">Course reading</span> are the three required course sources. In-text citations such as (McClellan, 2020) link to the full entry below.</p>
+    <ul class="refs">
+      <li id="r6">Alajaji, R. (2025, May 30). <em>She got an abortion. So a Texas cop used 83,000 cameras to track her down</em>. Electronic Frontier Foundation. <a href="https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down">https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down</a></li>
+      <li id="r7">American Civil Liberties Union. (2024, June 28). <em>Civil rights advocates achieve the nation&rsquo;s strongest police department policy on facial recognition technology</em> [Press release]. <a href="https://www.aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology">https://www.aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology</a></li>
+      <li id="r19">Buolamwini, J., &amp; Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. <em>Proceedings of Machine Learning Research, 81</em>, 77&ndash;91. <a href="https://proceedings.mlr.press/v81/buolamwini18a.html">https://proceedings.mlr.press/v81/buolamwini18a.html</a></li>
+      <li id="r16">Electronic Frontier Foundation. (2025, October). <em>Flock Safety and Texas sheriff claimed license plate search was for a missing person</em>. <a href="https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it">https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it</a></li>
+      <li id="r15">European Commission. (n.d.). <em>Article 5: Prohibited AI practices</em>. AI Act Service Desk. Retrieved November 28, 2026, from <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5">https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5</a></li>
+      <li id="r4">Flock Safety. (2026). <em>What do Flock cameras actually capture? Vehicles, not faces</em>. <a href="https://www.flocksafety.com/blog/what-do-flock-cameras-actually-capture">https://www.flocksafety.com/blog/what-do-flock-cameras-actually-capture</a></li>
+      <li id="r18">404 Media. (2025a). <em>California cops investigate immigration protest with AI camera system</em>. <a href="https://www.404media.co/california-cops-investigate-immigration-protest-with-ai-camera-system/">https://www.404media.co/california-cops-investigate-immigration-protest-with-ai-camera-system/</a></li>
+      <li id="r17">404 Media. (2025b). <em>Police said they surveilled woman who had an abortion for her safety. Court records show they considered charging her with a crime</em>. <a href="https://www.404media.co/police-said-they-surveilled-woman-who-had-an-abortion-for-her-safety-court-records-show-they-considered-charging-her-with-a-crime/">https://www.404media.co/police-said-they-surveilled-woman-who-had-an-abortion-for-her-safety-court-records-show-they-considered-charging-her-with-a-crime/</a></li>
+      <li id="r12">Gesley, J., &amp; Spitzley, M. (2024, October). <em>Netherlands: Face-recognition company Clearview AI fined for violating EU&rsquo;s General Data Protection Regulation</em>. Library of Congress. <a href="https://www.loc.gov/item/global-legal-monitor/2024-10-16/netherlands-face-recognition-company-clearview-ai-fined-for-violating-eus-general-data-protection-regulation/">https://www.loc.gov/item/global-legal-monitor/2024-10-16/netherlands-face-recognition-company-clearview-ai-fined-for-violating-eus-general-data-protection-regulation/</a></li>
+      <li id="r13">Hardesty, L. (2018, February 11). Study finds gender and skin-type bias in commercial artificial-intelligence systems. <em>MIT News</em>. <a href="https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212">https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212</a></li>
       <li id="r5">Koebler, J., &amp; Cox, J. (2025, May 27). ICE taps into nationwide AI-enabled camera network, data shows. <em>404 Media</em>. <a href="https://www.404media.co/ice-taps-into-nationwide-ai-enabled-camera-network-data-shows">https://www.404media.co/ice-taps-into-nationwide-ai-enabled-camera-network-data-shows</a></li>
-      <li id="r6">Alajaji, R. (2025, May 30). She got an abortion. So a Texas cop used 83,000 cameras to track her down. <em>Electronic Frontier Foundation</em>. <a href="https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down">https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down</a></li>
-      <li id="r7">American Civil Liberties Union. (2024, June 28). Civil rights advocates achieve the nation's strongest police department policy on facial recognition technology [Press release]. <a href="https://www.aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology">https://www.aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology</a></li>
-      <li id="r8">NBC News. (2023, August). Detroit woman sues city after being falsely arrested while 8 months pregnant due to facial recognition technology. <a href="https://www.nbcnews.com/news/us-news/detroit-woman-sues-city-falsely-arrested-8-months-pregnant-due-facial-rcna98447">https://www.nbcnews.com/news/us-news/detroit-woman-sues-city-falsely-arrested-8-months-pregnant-due-facial-rcna98447</a></li>
-      <li id="r9">Michigan Public. (2025, September 5). Woman wrongly accused of carjacking loses lawsuit against Detroit police who used facial tech. <a href="https://www.michiganpublic.org/criminal-justice-legal-system/2025-09-05/woman-wrongly-accused-of-carjacking-loses-lawsuit-against-detroit-police-who-used-facial-tech">https://www.michiganpublic.org/criminal-justice-legal-system/2025-09-05/woman-wrongly-accused-of-carjacking-loses-lawsuit-against-detroit-police-who-used-facial-tech</a></li>
-      <li id="r10">NPR. (2025, December 16). Live cameras are tracking faces in New Orleans. Who should control them? <a href="https://www.npr.org/2025/12/16/nx-s1-5616681/new-orleans-live-facial-recognition-surveillance">https://www.npr.org/2025/12/16/nx-s1-5616681/new-orleans-live-facial-recognition-surveillance</a></li>
-      <li id="r11">Michigan Public. (2024, June 28). "It didn't make sense at all": Wrongful facial recognition arrest in Detroit leads to landmark settlement. <a href="https://www.michiganpublic.org/criminal-justice-legal-system/2024-06-28/it-didnt-make-sense-at-all-wrongful-facial-recognition-arrest-leads-to-landmark-settlement">https://www.michiganpublic.org/criminal-justice-legal-system/2024-06-28/it-didnt-make-sense-at-all-wrongful-facial-recognition-arrest-leads-to-landmark-settlement</a></li>
-      <li id="r12">Gesley, J., &amp; Spitzley, M. (2024, October). Netherlands: Face-recognition company Clearview AI fined for violating EU's General Data Protection Regulation. <em>Global Legal Monitor, Law Library of Congress</em>. <a href="https://www.loc.gov/item/global-legal-monitor/2024-10-16/netherlands-face-recognition-company-clearview-ai-fined-for-violating-eus-general-data-protection-regulation/">https://www.loc.gov/item/global-legal-monitor/2024-10-16/netherlands-face-recognition-company-clearview-ai-fined-for-violating-eus-general-data-protection-regulation/</a></li>
-      <li id="r13">Hardesty, L. (2018, February 11). Study finds gender and skin-type bias in commercial artificial-intelligence systems. <em>MIT News</em>. <a href="https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212">https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212</a>. Original study: Buolamwini, J., &amp; Gebru, T. (2018). Gender shades. <em>Proceedings of Machine Learning Research, 81</em>, 77–91. <a href="https://proceedings.mlr.press/v81/buolamwini18a.html">https://proceedings.mlr.press/v81/buolamwini18a.html</a></li>
-      <li id="r14">National Institute of Standards and Technology. (2019, December 19). NIST study evaluates effects of race, age, sex on face recognition software (NISTIR 8280). <a href="https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software">https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software</a></li>
-      <li id="r15">European Commission AI Act Service Desk. Article 5: Prohibited AI practices. Regulation (EU) 2024/1689 (AI Act). <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5">https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5</a></li>
-      <li id="r16">Electronic Frontier Foundation. (2025, October). Flock Safety and Texas sheriff claimed license plate search was for a missing person. <a href="https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it">https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it</a></li>
-      <li id="r17">404 Media. (2025). Police said they surveilled woman who had an abortion for her safety; court records show they considered charging her with a crime. <a href="https://www.404media.co/police-said-they-surveilled-woman-who-had-an-abortion-for-her-safety-court-records-show-they-considered-charging-her-with-a-crime/">https://www.404media.co/police-said-they-surveilled-woman-who-had-an-abortion-for-her-safety-court-records-show-they-considered-charging-her-with-a-crime/</a></li>
-      <li id="r18">404 Media. (2025). California cops investigate immigration protest with AI camera system. <a href="https://www.404media.co/california-cops-investigate-immigration-protest-with-ai-camera-system/">https://www.404media.co/california-cops-investigate-immigration-protest-with-ai-camera-system/</a></li>
-    </ol>
+      <li id="r1">Li, L., Mu, X., Li, S., &amp; Peng, H. (2020). A review of face recognition technology. <em>IEEE Access, 8</em>, 139110. <a href="https://doi.org/10.1109/ACCESS.2020.3011028">https://doi.org/10.1109/ACCESS.2020.3011028</a> <span class="badge">Course reading</span></li>
+      <li id="r3">Lin, S.-H. (2000). An introduction to face recognition technology. <em>Informing Science, 3</em>(1), 1&ndash;7. <a href="https://inform.nu/Articles/Vol3/v3n1p01-07.pdf">https://inform.nu/Articles/Vol3/v3n1p01-07.pdf</a> <span class="badge">Course reading</span></li>
+      <li id="r2">McClellan, E. (2020). Facial recognition technology: Balancing the benefits and concerns. <em>Journal of Business &amp; Technology Law, 15</em>(2), 363. <a href="https://digitalcommons.law.umaryland.edu/jbtl/vol15/iss2/7/">https://digitalcommons.law.umaryland.edu/jbtl/vol15/iss2/7/</a> <span class="badge">Course reading</span></li>
+      <li id="r11">Michigan Public. (2024, June 28). <em>&ldquo;It didn&rsquo;t make sense at all&rdquo;: Wrongful facial recognition arrest in Detroit leads to landmark settlement</em>. <a href="https://www.michiganpublic.org/criminal-justice-legal-system/2024-06-28/it-didnt-make-sense-at-all-wrongful-facial-recognition-arrest-leads-to-landmark-settlement">https://www.michiganpublic.org/criminal-justice-legal-system/2024-06-28/it-didnt-make-sense-at-all-wrongful-facial-recognition-arrest-leads-to-landmark-settlement</a></li>
+      <li id="r9">Michigan Public. (2025, September 5). <em>Woman wrongly accused of carjacking loses lawsuit against Detroit police who used facial tech</em>. <a href="https://www.michiganpublic.org/criminal-justice-legal-system/2025-09-05/woman-wrongly-accused-of-carjacking-loses-lawsuit-against-detroit-police-who-used-facial-tech">https://www.michiganpublic.org/criminal-justice-legal-system/2025-09-05/woman-wrongly-accused-of-carjacking-loses-lawsuit-against-detroit-police-who-used-facial-tech</a></li>
+      <li id="r14">National Institute of Standards and Technology. (2019, December 19). <em>NIST study evaluates effects of race, age, sex on face recognition software</em>. <a href="https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software">https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software</a></li>
+      <li id="r8">NBC News. (2023, August). <em>Detroit woman sues city after being falsely arrested while 8 months pregnant due to facial recognition technology</em>. <a href="https://www.nbcnews.com/news/us-news/detroit-woman-sues-city-falsely-arrested-8-months-pregnant-due-facial-rcna98447">https://www.nbcnews.com/news/us-news/detroit-woman-sues-city-falsely-arrested-8-months-pregnant-due-facial-rcna98447</a></li>
+      <li id="r10">NPR. (2025, December 16). <em>Live cameras are tracking faces in New Orleans. Who should control them?</em> <a href="https://www.npr.org/2025/12/16/nx-s1-5616681/new-orleans-live-facial-recognition-surveillance">https://www.npr.org/2025/12/16/nx-s1-5616681/new-orleans-live-facial-recognition-surveillance</a></li>
+    </ul>
   </div>
 </section>
 
@@ -521,7 +540,7 @@
   <div class="wrap">
     <div class="brand-row">watched.</div>
     <p>An IT 304 final project on facial recognition and AI surveillance cameras.</p>
-    <p>Team members: <span id="team">[add team member names]</span></p>
+    <p>Made by our IT 304 project team. See <a href="#team">Who made this</a>.</p>
     <p>Built with plain HTML, CSS and JavaScript and hosted on GitHub Pages. Print this page (Ctrl/Cmd + P) to save a PDF snapshot.</p>
   </div>
 </footer>
