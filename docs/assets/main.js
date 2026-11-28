@@ -65,3 +65,14 @@
   }
   [crowd,fpr,wanted].forEach(el=>el.addEventListener('input',update));update();
 })();
+
+// Nav border on scroll + theme toggle
+(function(){
+  const nav=document.querySelector('.nav');
+  const f=()=>nav.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',f,{passive:true});f();
+  const btn=document.getElementById('themeToggle');
+  btn.addEventListener('click',()=>{
+    const root=document.documentElement;const next=root.dataset.theme==='dark'?'light':'dark';
+    root.dataset.theme=next;try{localStorage.setItem('theme',next)}catch(e){}
+  });
+})();
