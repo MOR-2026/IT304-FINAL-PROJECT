@@ -5,23 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watched: Facial Recognition &amp; AI Cameras | IT 304 Final Project</title>
 <meta name="description" content="A plain-language look at facial recognition and AI surveillance cameras like Flock Safety: how they work, where they are used, what goes wrong, and how different ethical lenses judge them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
 </head>
 <body>
 
 <nav class="nav" aria-label="Sections">
   <div class="wrap">
-    <a class="brand" href="#top">WATCHED<span>.</span></a>
+    <a class="brand" href="#top"><svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6" opacity=".35"/><path d="M3 9V5a2 2 0 0 1 2-2h4M15 3h4a2 2 0 0 1 2 2v4M21 15v4a2 2 0 0 1-2 2h-4M9 21H5a2 2 0 0 1-2-2v-4" stroke="#0fa0b3" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="11" r="3" stroke="#0fa0b3" stroke-width="1.6"/><path d="M7.5 17.5c1-2 2.7-3 4.5-3s3.5 1 4.5 3" stroke="#0fa0b3" stroke-width="1.6" stroke-linecap="round"/></svg>watched.</a>
     <ul>
-      <li><a class="link" href="#intro">1 · The tech</a></li>
-      <li><a class="link" href="#apps">2 · Real uses</a></li>
-      <li><a class="link" href="#challenges">3 · Challenges</a></li>
-      <li><a class="link" href="#critical">4 · Critical view</a></li>
-      <li><a class="link" href="#lenses">5 · Ethical lenses</a></li>
-      <li><a class="link" href="#recs">6 · What to do</a></li>
+      <li><a class="link" href="#intro">Tech</a></li>
+      <li><a class="link" href="#apps">Uses</a></li>
+      <li><a class="link" href="#challenges">Challenges</a></li>
+      <li><a class="link" href="#critical">Critique</a></li>
+      <li><a class="link" href="#lenses">Ethics</a></li>
+      <li><a class="link" href="#recs">Actions</a></li>
       <li><a class="link" href="#refs">Sources</a></li>
     </ul>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <a class="cta" href="#lenses">Read the ethics</a>
   </div>
   <div class="progress" id="progress"></div>
 </nav>
@@ -35,28 +41,26 @@
       <p class="lede">AI cameras now read license plates, scan crowds and match faces against databases of billions of photos. This site explains how the technology works, where police and companies already use it, and why people disagree so sharply about whether it makes us safer.</p>
       <a class="btn" href="#intro">Start the story ↓</a>
       <a class="btn ghost" href="#lenses">Jump to the ethics</a>
-      <div class="meta">Team project for IT 304 (Social Impact of Information Technology). Every real-world claim links to a source in the <a href="#refs" style="color:#c9cfe0">reference list</a>.</div>
+      <div class="meta">Team project for IT 304 (Social Impact of Information Technology). Every real-world claim links to a source in the <a href="#refs">reference list</a>.</div>
     </div>
     <div class="scan-box" aria-hidden="true">
-      <svg viewBox="0 0 300 300" width="100%" height="100%">
-        <defs>
-          <linearGradient id="fg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3a466f"/><stop offset="1" stop-color="#1b2240"/></linearGradient>
-        </defs>
-        <ellipse cx="150" cy="140" rx="78" ry="98" fill="url(#fg)" stroke="#5b6894" stroke-width="2"/>
-        <g stroke="#f2a93b" stroke-width="1" opacity=".75" fill="none">
+      <div class="tb"><span class="dots3"><i></i><i></i><i></i></span><span>CAM-04 · LIVE</span></div>
+      <svg viewBox="0 0 300 300" width="100%">
+        <ellipse cx="150" cy="140" rx="78" ry="98" fill="#0fa0b3" fill-opacity=".08" stroke="#0fa0b3" stroke-opacity=".45" stroke-width="1.5"/>
+        <g stroke="#0fa0b3" stroke-width="1" opacity=".8" fill="none">
           <path d="M110 120 L150 105 L190 120 L170 175 L150 200 L130 175 Z"/>
           <path d="M110 120 L130 175 M190 120 L170 175 M150 105 L150 200 M118 118 L182 118 M130 175 L170 175 M150 150 L110 120 M150 150 L190 120 M150 150 L130 175 M150 150 L170 175"/>
         </g>
-        <g fill="#f2a93b">
+        <g fill="#0fa0b3">
           <circle cx="110" cy="120" r="3.5"/><circle cx="190" cy="120" r="3.5"/><circle cx="150" cy="105" r="3"/>
           <circle cx="150" cy="150" r="3.5"/><circle cx="130" cy="175" r="3"/><circle cx="170" cy="175" r="3"/><circle cx="150" cy="200" r="3"/>
         </g>
-        <g stroke="#e0483e" stroke-width="3" fill="none">
-          <path d="M60 50 h30 M60 50 v30"/><path d="M240 50 h-30 M240 50 v30"/>
-          <path d="M60 250 h30 M60 250 v-30"/><path d="M240 250 h-30 M240 250 v-30"/>
+        <g stroke="#e5484d" stroke-width="2.5" fill="none" stroke-linecap="round">
+          <path d="M60 50 h28 M60 50 v28"/><path d="M240 50 h-28 M240 50 v28"/>
+          <path d="M60 240 h28 M60 240 v-28"/><path d="M240 240 h-28 M240 240 v-28"/>
         </g>
-        <rect x="70" y="262" width="160" height="26" rx="5" fill="#e0483e"/>
-        <text x="150" y="280" fill="#fff" font-family="monospace" font-size="13" text-anchor="middle">MATCH 97.3% · ID #4471</text>
+        <rect x="72" y="258" width="156" height="26" rx="13" fill="#e5484d" fill-opacity=".1" stroke="#e5484d" stroke-opacity=".5"/>
+        <text x="150" y="275" fill="#e5484d" font-family="JetBrains Mono, monospace" font-size="11.5" text-anchor="middle">match 97.3% · id #4471</text>
       </svg>
       <div class="scan-line"></div>
     </div>
@@ -174,7 +178,7 @@
       <div class="case-body">
         <p><strong>What happened.</strong> In 2020 Detroit police arrested <strong>Robert Williams</strong> at his home in Farmington Hills, in front of his wife and two young daughters, for allegedly stealing watches from a Detroit store. The lead came from a facial recognition search, and it was wrong.<sup class="cite"><a href="#r7">[7]</a></sup> In 2023, <strong>Porcha Woodruff</strong>, eight months pregnant, was arrested at home in front of her children for robbery and carjacking based on a facial recognition match. She was held until about 7 p.m., and prosecutors dropped the case for "insufficient evidence."<sup class="cite"><a href="#r8">[8]</a></sup></p>
       </div>
-      <div style="background:var(--night);padding:0 28px 26px">
+      <div class="case-story">
         <div class="story" aria-label="Comic-style story of a wrongful arrest">
           <div class="panel"><div class="pn">Panel 1</div><div class="big">📹</div><p>A theft is caught on a store's grainy security camera.</p></div>
           <div class="panel"><div class="pn">Panel 2</div><div class="big">🖥️</div><p>An analyst runs the still image through face-search software against a huge photo database.</p></div>
@@ -236,8 +240,8 @@
     <div class="chart reveal" id="chart-gs">
       <h4>Error rates of commercial face-analysis software, by group</h4>
       <div class="sub">"Gender Shades" study (MIT, 2018): three commercial systems tested on gender classification.</div>
-      <div class="bar-row"><span class="bar-label">Lighter-skinned men (worst system)</span><div class="bar-track"><div class="bar" data-w="0.8" style="background:var(--teal)"></div></div><span class="bar-val">0.8%</span></div>
-      <div class="bar-row"><span class="bar-label">Darker-skinned women, system A</span><div class="bar-track"><div class="bar" data-w="20.8" style="background:var(--accent-2)"></div></div><span class="bar-val">20.8%</span></div>
+      <div class="bar-row"><span class="bar-label">Lighter-skinned men (worst system)</span><div class="bar-track"><div class="bar" data-w="0.8" style="background:var(--green)"></div></div><span class="bar-val">0.8%</span></div>
+      <div class="bar-row"><span class="bar-label">Darker-skinned women, system A</span><div class="bar-track"><div class="bar" data-w="20.8" style="background:var(--amber)"></div></div><span class="bar-val">20.8%</span></div>
       <div class="bar-row"><span class="bar-label">Darker-skinned women, system B</span><div class="bar-track"><div class="bar" data-w="34.5" style="background:var(--accent)"></div></div><span class="bar-val">34.5%</span></div>
       <div class="bar-row"><span class="bar-label">Darker-skinned women, system C</span><div class="bar-track"><div class="bar" data-w="34.7" style="background:var(--accent)"></div></div><span class="bar-val">34.7%</span></div>
       <div class="src">Source: Buolamwini &amp; Gebru (2018), via MIT News.<sup class="cite"><a href="#r13">[13]</a></sup> Note: this study measured <em>gender classification</em>, not identity matching, but it exposed how training data skews results.</div>
@@ -272,12 +276,12 @@
         <input type="range" id="fpr" min="0.01" max="2" step="0.01" value="0.1">
         <label for="wanted">Actually wanted people in the crowd: <output id="wantedOut">5</output></label>
         <input type="range" id="wanted" min="1" max="50" step="1" value="5">
-        <p style="margin-top:18px;font-size:17px">Expected <b style="color:var(--accent)">false alerts</b> per day: <b id="falseN" style="color:var(--accent);font-size:24px">100</b><br>
-        Chance that any given alert is a <b>real</b> suspect: <b id="ppv" style="font-size:24px">4.8%</b></p>
+        <p class="readout">Expected <b style="color:var(--accent)">false alerts</b> per day: <b class="num" id="falseN" style="color:var(--accent)">100</b><br>
+        Chance that any given alert is a <b>real</b> suspect: <b class="num" id="ppv">4.8%</b></p>
       </div>
       <div>
         <div class="dots" id="dots" aria-hidden="true"></div>
-        <div class="legend"><span style="--c:var(--teal)">correct alert</span><span style="--c:var(--accent)">false alert (innocent person flagged)</span></div>
+        <div class="legend"><span style="--c:var(--green)">correct alert</span><span style="--c:var(--accent)">false alert (innocent person flagged)</span></div>
         <p class="muted" style="font-size:14px;margin-top:8px">Each dot is one alert. Assumes the system catches every wanted person, a best case.</p>
       </div>
     </div>
@@ -291,9 +295,9 @@
 </section>
 
 <!-- ============ 4. CRITICAL DISCUSSION ============ -->
-<section id="critical" class="dark">
+<section id="critical">
   <div class="wrap">
-    <div class="eyebrow" style="color:var(--accent-2)">Part 3a · Critical discussion</div>
+    <div class="eyebrow">Part 3a · Critical discussion</div>
     <h2>Social implications: what is really at stake?</h2>
     <p class="lead narrow">It is tempting to treat this as a technical problem: fix the bias, improve the cameras. But even a <em>perfect</em> system would raise hard questions. As our law review source notes, even accurate facial recognition creates privacy and safety concerns.<sup class="cite"><a href="#r2">[2]</a></sup></p>
 
@@ -332,23 +336,23 @@
     <div class="chart reveal">
       <h4>Risk map: not all uses are equal</h4>
       <div class="sub">Our team's assessment of the uses on this site, by how much choice people have and how many people are scanned.</div>
-      <svg viewBox="0 0 640 380" width="100%" style="max-width:720px;display:block;margin:0 auto" role="img" aria-label="Two by two chart. Horizontal axis: how many people are scanned. Vertical axis: how much consent people have. Phone unlock is high consent and few people. Airport check is moderate consent. Detroit police search is low consent, mid scale. Flock network and Clearview are low consent, large scale. New Orleans live scanning is lowest consent and large scale.">
-        <rect x="70" y="20" width="270" height="160" fill="#1c3a3a"/>
-        <rect x="340" y="20" width="270" height="160" fill="#3a3220"/>
-        <rect x="70" y="180" width="270" height="160" fill="#3a3220"/>
-        <rect x="340" y="180" width="270" height="160" fill="#4a2020"/>
-        <text x="80" y="40" fill="#7fd1c5" font-size="13" font-weight="700">LOWER RISK</text>
-        <text x="600" y="200" fill="#ff8f86" font-size="13" font-weight="700" text-anchor="end">HIGHEST RISK</text>
-        <line x1="70" y1="340" x2="615" y2="340" stroke="#9aa3bd"/><line x1="70" y1="340" x2="70" y2="15" stroke="#9aa3bd"/>
-        <text x="340" y="370" fill="#9aa3bd" font-size="13" text-anchor="middle">Scale: one person → everyone who passes by</text>
-        <text x="22" y="180" fill="#9aa3bd" font-size="13" text-anchor="middle" transform="rotate(-90 22 180)">Consent: none → chosen</text>
-        <g font-size="13" fill="#fff">
-          <circle cx="120" cy="60" r="8" fill="#1f9e8f"/><text x="134" y="65">Phone unlock (1:1)</text>
-          <circle cx="250" cy="130" r="8" fill="#f2a93b"/><text x="264" y="135">Airport ID check</text>
-          <circle cx="250" cy="250" r="8" fill="#f2a93b"/><text x="160" y="275">Detroit face search</text>
-          <circle cx="470" cy="270" r="8" fill="#e0483e"/><text x="484" y="275">Flock network</text>
-          <circle cx="430" cy="230" r="8" fill="#e0483e"/><text x="444" y="235">Clearview</text>
-          <circle cx="560" cy="315" r="8" fill="#e0483e"/><text x="546" y="320" text-anchor="end">NOLA live scan</text>
+      <svg class="risk" viewBox="0 0 640 380" width="100%" style="max-width:720px;display:block;margin:0 auto" role="img" aria-label="Two by two chart. Horizontal axis: how many people are scanned. Vertical axis: how much consent people have. Phone unlock is high consent and few people. Airport check is moderate consent. Detroit police search is low consent, mid scale. Flock network and Clearview are low consent, large scale. New Orleans live scanning is lowest consent and large scale.">
+        <rect class="q-low" x="70" y="20" width="270" height="160" rx="10"/>
+        <rect class="q-mid" x="342" y="20" width="270" height="160" rx="10"/>
+        <rect class="q-mid" x="70" y="182" width="270" height="158" rx="10"/>
+        <rect class="q-high" x="342" y="182" width="270" height="158" rx="10"/>
+        <text class="lbl-low" x="84" y="42" font-size="11.5" font-weight="600" letter-spacing="1.2">LOWER RISK</text>
+        <text class="lbl-high" x="598" y="204" font-size="11.5" font-weight="600" letter-spacing="1.2" text-anchor="end">HIGHEST RISK</text>
+        <line class="axis" x1="62" y1="348" x2="615" y2="348"/><line class="axis" x1="62" y1="348" x2="62" y2="15"/>
+        <text class="axis-t" x="340" y="372" font-size="12" text-anchor="middle">scale: one person → everyone who passes by</text>
+        <text class="axis-t" x="30" y="180" font-size="12" text-anchor="middle" transform="rotate(-90 30 180)">consent: none → chosen</text>
+        <g font-size="13" font-weight="600">
+          <circle cx="120" cy="66" r="7" fill="#2fa77d"/><text x="134" y="71">Phone unlock (1:1)</text>
+          <circle cx="250" cy="130" r="7" fill="#e8a33a"/><text x="264" y="135">Airport ID check</text>
+          <circle cx="250" cy="250" r="7" fill="#e8a33a"/><text x="160" y="275">Detroit face search</text>
+          <circle cx="470" cy="270" r="7" fill="#e5484d"/><text x="484" y="275">Flock network</text>
+          <circle cx="430" cy="232" r="7" fill="#e5484d"/><text x="444" y="237">Clearview</text>
+          <circle cx="560" cy="315" r="7" fill="#e5484d"/><text x="546" y="320" text-anchor="end">NOLA live scan</text>
         </g>
       </svg>
       <div class="src">Placement is our team's judgment based on the cases above, not measured data.</div>
@@ -428,7 +432,7 @@
     <p class="lead narrow">We don't think a single answer fits every use. Our recommendations follow the logic of the lenses: <strong>allow consent-based and narrowly targeted uses, restrict mass surveillance, and build in checks for when the system is wrong.</strong></p>
 
     <div class="grid g3">
-      <div class="card rec reveal" style="--c:var(--blue)">
+      <div class="card rec reveal" style="--c:var(--primary)">
         <div class="who">Technical</div>
         <h4>Build it to fail safely</h4>
         <ul>
@@ -439,7 +443,7 @@
           <li>Show match results with <strong>confidence scores and warnings</strong>, never as a single "hit."</li>
         </ul>
       </div>
-      <div class="card rec reveal" style="--c:var(--teal)">
+      <div class="card rec reveal" style="--c:var(--green)">
         <div class="who">Social / organizational</div>
         <h4>Keep humans honest</h4>
         <ul>
@@ -515,9 +519,10 @@
 
 <footer>
   <div class="wrap">
-    <p><strong style="color:#fff">WATCHED.</strong> An IT 304 final project on facial recognition and AI surveillance cameras.</p>
+    <div class="brand-row">watched.</div>
+    <p>An IT 304 final project on facial recognition and AI surveillance cameras.</p>
     <p>Team members: <span id="team">[add team member names]</span></p>
-    <p>Built with plain HTML, CSS and JavaScript and hosted on GitHub Pages. Interactive pieces work without any outside libraries. Print this page (Ctrl/Cmd + P) to save a PDF snapshot.</p>
+    <p>Built with plain HTML, CSS and JavaScript and hosted on GitHub Pages. Print this page (Ctrl/Cmd + P) to save a PDF snapshot.</p>
   </div>
 </footer>
 
