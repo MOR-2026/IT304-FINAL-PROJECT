@@ -3,17 +3,6 @@ Final project for IT-304 GMU 2026 Fall semester
 
 **Topic:** Facial recognition and AI surveillance cameras (Flock Safety, police face search, live face scanning).
 
-
-## Preview locally
-```bash
-cd docs && python3 -m http.server 8000
-# open http://localhost:8000
-```
-
-## PDF snapshot for submission
-Open the live site in Chrome → **Print** (Ctrl/Cmd + P) → *Save as PDF*, and turn on **Background graphics**.
-The page has print styles that expand all ethical-lens tabs and show every chart.
-
 ## Structure
 | Rubric item | Section on the site |
 |---|---|
